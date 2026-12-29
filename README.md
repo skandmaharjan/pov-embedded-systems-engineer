@@ -39,7 +39,7 @@ There's also a free lab with 10 programs you can change however you like, and a 
 | **Three boards** | **Light sensor** |
 | ![Boards](screenshots/boards.jpg) | ![Sensor](screenshots/sensor.jpg) |
 
-The boards are made up, so you won't find them in a store. The main one follows the pin names and part placement of a real development board, with its own name and artwork.
+The boards are made up. The main one follows the pin names and part placement of a real development board, with its own name and artwork.
 
 ## How it works
 
